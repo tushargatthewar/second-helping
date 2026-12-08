@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tushargatthewar.github.io/second-helping/sitemap.xml
